@@ -1,231 +1,189 @@
-<!DOCTYPE html>
-<html lang="en">
-    <head>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-        <meta name="description" content="Portfolio for Daniel Flores" />
-        <meta name="author" content="Daniel Flores" />
-        <title>DANIEL FLORES</title>
-        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
-        <!-- Font Awesome icons (free version)-->
-        <script src="https://use.fontawesome.com/releases/v5.15.4/js/all.js" crossorigin="anonymous"></script>
-        <!-- Google fonts-->
-        <link href="https://fonts.googleapis.com/css?family=Varela+Round" rel="stylesheet" />
-        <link href="https://fonts.googleapis.com/css?family=Nunito:200,200i,300,300i,400,400i,600,600i,700,700i,800,800i,900,900i" rel="stylesheet" />
-        <!-- Core theme CSS (includes Bootstrap)-->
-        <link href="css/styles.css" rel="stylesheet" />
-    </head>
-    <body id="page-top">
-        <!-- Navigation-->
-        <nav class="navbar navbar-expand-lg navbar-light fixed-top" id="mainNav">
-            <div class="container px-4 px-lg-5">
-                <a class="navbar-brand" href="#page-top">DANIEL FLORES</a>
-                <button class="navbar-toggler navbar-toggler-right" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
-                    Menu
-                    <i class="fas fa-bars"></i>
-                </button>
-                <div class="collapse navbar-collapse" id="navbarResponsive">
-                    <ul class="navbar-nav ms-auto">
-                        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-                    </ul>
-                </div>
+<!doctype html>
+<html lang="en" data-sky="day">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#85c9ff">
+  <title>Daniel Flores | Software Engineer</title>
+  <meta name="description" content="Daniel Flores, software engineer at QA Wolf. Explore my web projects and iOS apps from a little workshop in the clouds.">
+  <link rel="icon" href="assets/sky/heart.png">
+  <link rel="preload" href="assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/scene.css">
+  <link rel="stylesheet" href="css/workshop.css">
+  <script src="js/scripts.js" defer></script>
+  <script src="js/workshop.js" defer></script>
+  <script src="js/sound.js" defer></script>
+</head>
+<body id="page-top">
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
+    <symbol id="mark" viewBox="0 0 37 20" fill="currentColor">
+      <path fill-rule="evenodd" d="M10 0h5v19H3v-2H1V8h2V6h7Zm0 10H6v5h4Z"/>
+      <path d="M19 19v-9h-2V6h2V2h2V0h9v4h-5v2h4v4h-4v9Z"/><path fill="#ff513c" d="M31 14h5v5h-5z"/>
+    </symbol>
+  </svg>
+  <main>
+    <section class="sky" aria-label="Introduction">
+      <div class="weather" aria-hidden="true">
+        <img class="bank" src="assets/sky/bank.png" alt="">
+        <img class="cloud north" src="assets/sky/cloud.png" alt="">
+        <img class="cloud west" src="assets/sky/cloud.png" alt="">
+        <img class="cloud east" src="assets/sky/cloud.png" alt="">
+        <img class="cloud low" src="assets/sky/cloud.png" alt="">
+        <img class="grove distant" src="assets/sky/grove.png" alt="">
+        <img class="grove near" src="assets/sky/grove.png" alt="">
+      </div>
+      <header class="bar">
+        <a class="logo" href="#page-top" aria-label="Daniel Flores, home"><svg aria-hidden="true"><use href="#mark"/></svg></a>
+        <nav aria-label="Main"><a href="#projects">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+        <div class="audio-slot">
+          <button hidden class="sound" type="button" aria-label="Sound off" aria-pressed="false" title="Sound off">
+            <span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+            <span class="caption">Sound off</span>
+          </button>
+        </div>
+      </header>
+      <div class="scene">
+        <div class="intro">
+          <h1>Daniel<br>Flores<span class="period">.</span></h1>
+          <p>Software engineer at <a href="https://www.qawolf.com/">QA Wolf</a>.<br>I build for the web and iOS.</p>
+          <div class="actions">
+            <a class="pill" href="#projects">View work <svg aria-hidden="true"><use href="#down"/></svg></a>
+            <a class="social" aria-label="GitHub" href="https://github.com/dnlflores"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.8 11.8 0 0 0-3.73 23c.59.1.81-.26.81-.57v-2.2c-3.3.71-4-1.4-4-1.4-.54-1.37-1.32-1.74-1.32-1.74-1.08-.74.08-.73.08-.73 1.2.09 1.83 1.23 1.83 1.23 1.06 1.82 2.78 1.3 3.46.99.11-.77.42-1.3.76-1.6-2.64-.3-5.41-1.32-5.41-5.87 0-1.3.46-2.36 1.22-3.2-.12-.3-.53-1.5.12-3.15 0 0 1-.32 3.27 1.22a11.32 11.32 0 0 1 5.95 0c2.26-1.54 3.26-1.22 3.26-1.22.65 1.65.24 2.85.12 3.15a4.6 4.6 0 0 1 1.22 3.2c0 4.56-2.78 5.56-5.43 5.86.43.37.81 1.1.81 2.2v3.26c0 .32.22.68.82.57A11.8 11.8 0 0 0 12 .5Z"/></svg></a>
+            <a class="social" aria-label="LinkedIn" href="https://www.linkedin.com/in/daniel-flores-764a0b21b/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="1" width="22" height="22" rx="2"/><path fill="var(--sky-mid)" d="M4.4 9.3v10.3h3.2V9.3ZM6 4.2a1.85 1.85 0 1 0 0 3.7 1.85 1.85 0 0 0 0-3.7Zm3.6 5.1v10.3h3.2v-5.1c0-1.34.26-2.63 1.94-2.63 1.65 0 1.68 1.53 1.68 2.72v5.01h3.2v-5.66c0-2.78-.6-4.9-3.83-4.9-1.55 0-2.6.85-3.04 1.66h-.05V9.3Z"/></svg></a>
+          </div>
+        </div>
+        <div class="island">
+          <img class="workshop" fetchpriority="high" src="assets/sky/island.png" width="232" height="212" alt="A little workshop under a cherry tree, floating above the clouds.">
+          <div class="playground" hidden>
+            <img class="lights" src="assets/sky/lights.png" alt="">
+            <canvas width="328" height="262" aria-hidden="true"></canvas>
+            <button class="house" aria-label="Workshop lights" aria-pressed="false" title="Workshop lights"></button>
+            <button class="tree" aria-label="Scatter blossoms" title="Scatter blossoms"></button>
+            <button class="cat" aria-label="Pet the cat" title="Pet the cat">
+              <img class="kitten" src="assets/sky/kitten.png" alt="">
+              <img class="heart" src="assets/sky/heart.png" alt="">
+            </button>
+            <span class="response" role="status"></span>
+          </div>
+        </div>
+      </div>
+      <div class="toolbar">
+        <span class="location"><svg viewBox="0 0 16 18" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M5 1h6v2h2v2h1v6h-2v2h-2v2H9v2H7v-2H6v-2H4v-2H2V5h1V3h2Zm1 4v4h4V5Z"/></svg>Baltimore, MD <time id="local"></time></span>
+        <div class="controls" hidden>
+          <div role="group" aria-label="Time of day" class="times">
+            <button data-time="day" aria-pressed="true" aria-label="Day" title="Day">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#ffbf19" stroke="#a85305" d="M9 7h6v2h2v6h-2v2H9v-2H7V9h2z"/>
+                <path stroke="#a85305" stroke-width="2" d="M12 1v4m0 14v4M1 12h4m14 0h4M4 4l3 3m10 10 3 3M20 4l-3 3M7 17l-3 3"/>
+              </svg>
+            </button>
+            <button data-time="sunset" aria-pressed="false" aria-label="Sunset" title="Sunset">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#ff6f3d" stroke="#af3937" d="M5 15v-4h2V9h2V7h6v2h2v2h2v4Z"/>
+                <path stroke="#af3937" stroke-width="2" d="M12 1v4M3 5l3 3m15-3-3 3M1 15h22M5 18h14M9 21h6"/>
+              </svg>
+            </button>
+            <button data-time="night" aria-pressed="false" aria-label="Night" title="Night">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#9389ef" stroke="#392f75" d="M11 2v3H9v6h2v2h2v2h6v-2h2v4h-2v2h-2v2H7v-2H5v-2H3V7h2V5h2V3z"/>
+                <path stroke="#392f75" stroke-width="2" d="M17 2v6m-3-3h6"/>
+              </svg>
+            </button>
+          </div>
+          <button class="motion" aria-label="Pause motion" title="Pause motion">
+            <svg viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path class="pause" d="M4 3h4v14H4zm8 0h4v14h-4z"/><path class="play" d="M5 2v16l12-8z"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+    <section id="projects" class="section">
+      <h2>Selected work<span>.</span></h2>
+      <div class="showcase">
+        <div class="display" aria-hidden="true">
+          <img class="display-cloud" src="assets/sky/cloud.png" alt="" loading="lazy">
+          <img src="assets/sky/talaria.png" alt="" data-toy="talaria" loading="lazy">
+          <img src="assets/sky/deals.png" alt="" data-toy="deals" loading="lazy">
+          <img src="assets/sky/music.png" alt="" data-toy="music" loading="lazy">
+          <img src="assets/sky/camera.png" alt="" data-toy="camera" loading="lazy">
+          <img src="assets/sky/trades.png" alt="" data-toy="trades" loading="lazy">
+        </div>
+        <div class="projects">
+          <details name="work" data-art="talaria" open>
+            <summary><span class="number">01</span>Talaria<span class="type">iPhone &amp; iPad</span><span class="plus" aria-hidden="true"></span></summary>
+            <div class="description">
+              <p>I wanted to leave my Mac at home and still chat with the agents running on it. Talaria is a native SwiftUI inbox for those conversations.</p>
+              <a class="under" href="https://github.com/dnlflores/talaria" aria-label="View on GitHub: Talaria">View on GitHub <svg aria-hidden="true"><use href="#out"/></svg></a>
             </div>
-        </nav>
-        <!-- Masthead-->
-        <header class="masthead">
-            <div class="container px-4 px-lg-5 d-flex h-100 align-items-center justify-content-center">
-                <div class="d-flex justify-content-center">
-                    <div class="text-center">
-                        <h1 class="mx-auto my-0 text-uppercase">Welcome</h1>
-                        <h2 class="text-white-50 mx-auto mt-2 mb-5">I am a software engineer with a passion for debugging and development</h2>
-                        <a class="btn btn-primary" href="#about">Get To Know Me</a>
-                    </div>
-                </div>
+          </details>
+          <details name="work" data-art="deals">
+            <summary><span class="number">02</span>Switch 2 Deals<span class="type">Shopping tool</span><span class="plus" aria-hidden="true"></span></summary>
+            <div class="description">
+              <p>I put Black Friday game prices from several stores in one place, with filters for genre and format and a cart to plan a budget.</p>
+              <a class="under" href="https://github.com/dnlflores/switch2-deals" aria-label="View on GitHub: Switch 2 Deals">View on GitHub <svg aria-hidden="true"><use href="#out"/></svg></a>
             </div>
-        </header>
-        <!-- About-->
-        <section class="about-section text-center" id="about">
-            <div class="container px-4 px-lg-5">
-                <div class="row gx-4 gx-lg-5 justify-content-center">
-                    <div class="col-lg-8">
-                        <img src="assets/img/profile-pic.jpg" alt="me" class="img-thumbnail">
-                        <h2 class="text-white mb-4">Daniel Flores - Software Engineer</h2>
-                        <p class="text-white-50">
-                            Since I was a kid I have always had a love for tech. I've been tinkering with my gaming devices and phones from
-                            my GameBoy Advance SP to my iPhone 7 to my Switch today. The skills I learned, to research and debug, has helped me tremendously
-                            in my software deveolopment career. I've built full stack web applications using React/Redux, JavaScript, Python, Flask
-                            and more. Check out my resume below!
-                            <div>
-                                <a class="btn btn-primary" href="assets/Flores_Daniel_Resume.docx" target="_blank">Resume</a>
-                            </div>
-                        </p>
-                    </div>
-                </div>
+          </details>
+          <details name="work" data-art="music">
+            <summary><span class="number">03</span>DFloCloud<span class="type">Music sharing</span><span class="plus" aria-hidden="true"></span></summary>
+            <div class="description">
+              <p>Upload a track, give it cover art, and share a playlist. My take on the parts of SoundCloud I liked most.</p>
+              <a class="under" href="https://github.com/dnlflores/dflocloud" aria-label="View on GitHub: DFloCloud">View on GitHub <svg aria-hidden="true"><use href="#out"/></svg></a>
             </div>
-        </section>
-        <!-- Skills-->
-        <section class="skills-section text-center bg-light" id="skills">
-            <div class="container px-4 px-lg-5">
-                <div class="row gx-4 gx-lg-5 justify-content-center">
-                    <div class="col-lg-8">
-                        <h2 class="text-black mb-4 skills-title">Skills</h2>
-                        <p class="text-black-50">
-                            These are some of my skills!
-                        </p>
-                        <div class="skills-container">
-                            <div>
-                                <img class="img-fluid logo" src="assets/img/react.png" alt="react-logo" />
-                                <p class="text-black-50"> 
-                                    React.js
-                                </p>
-                            </div>
-                            <div>
-                                <img class="img-fluid logo" src="assets/img/javascript.png" alt="javascript-logo" />
-                                <p class="text-black-50"> 
-                                    JavaScript
-                                </p>
-                            </div>
-                            <div>
-                                <img class="img-fluid logo" src="assets/img/html5.png" alt="html-logo" />
-                                <p class="text-black-50"> 
-                                    HTML
-                                </p>
-                            </div>
-                            <div>
-                                <img class="img-fluid logo" src="assets/img/css3.png" alt="css-logo" />
-                                <p class="text-black-50"> 
-                                    CSS
-                                </p>
-                            </div>
-                            <div>
-                                <img class="img-fluid logo" src="assets/img/python.png" alt="python-logo" />
-                                <p class="text-black-50"> 
-                                    Python
-                                </p>
-                            </div>
-                            <div>
-                                <img class="img-fluid logo" src="assets/img/postgresql.png" alt="postgresql-logo" />
-                                <p class="text-black-50"> 
-                                    PostgreSQL
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+          </details>
+          <details name="work" data-art="camera">
+            <summary><span class="number">04</span>Gamestagram<span class="type">Social network</span><span class="plus" aria-hidden="true"></span></summary>
+            <div class="description">
+              <p>A photo feed for gaming. Follow other players, share a moment from a game, and talk about it in the comments.</p>
+              <a class="under" href="https://github.com/dnlflores/gamestagram" aria-label="View on GitHub: Gamestagram">View on GitHub <svg aria-hidden="true"><use href="#out"/></svg></a>
             </div>
-        </section>
-        <!-- Projects-->
-        <section class="projects-section bg-light" id="projects">
-            <div class="container px-4 px-lg-5">
-                <!-- Featured Project Row-->
-                <div class="row gx-0 align-items-center">
-                    <div class="col-xl-8 col-lg-7"><img class="img-fluid mb-3 mb-lg-0" src="assets/img/CreateAPost.gif" alt="pokeup" /></div>
-                    <div class="col-xl-4 col-lg-5">
-                        <div class="featured-text text-center text-lg-left">
-                            <h4>PokéUp</h4>
-                            <p class="text-black-50 mb-0">
-                                PokéUp is an e-commerce website for trainers and their Pokémon.
-                                You can buy, sell, and trade with other users on the site. 
-                            </p>
-                        </div>
-                    </div>
-                </div>
-                <!-- Project One Row-->
-                <div class="row gx-0 mb-5 mb-lg-0 justify-content-center">
-                    <div class="col-lg-6"><img class="img-fit" src="assets/img/gamestagram-demo.gif" alt="gamestagram" /></div>
-                    <div class="col-lg-6">
-                        <div class="bg-black text-center h-100 project">
-                            <div class="d-flex h-100">
-                                <div class="project-text w-100 my-auto text-center text-lg-left">
-                                    <h4 class="text-white">Gamestagram</h4>
-                                    <p class="mb-0 text-white-50">
-                                        Gamestagram is a clone of Instagram but is meant for only game posting. 
-                                        You can comment and like other user's posts and have conversations on there. 
-                                        You can also follow people, and see a list of posts based on who you're following. 
-                                        Each user has a profile where you can view the follower and following information.
-                                    </p>
-                                    <hr class="d-none d-lg-block mb-0 ms-0" />
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- Project Two Row-->
-                <div class="row gx-0 justify-content-center">
-                    <div class="col-lg-6"><img class="img-fit" src="assets/img/LandingPage.gif" alt="dflocloud" /></div>
-                    <div class="col-lg-6 order-lg-first">
-                        <div class="bg-black text-center h-100 project">
-                            <div class="d-flex h-100">
-                                <div class="project-text w-100 my-auto text-center text-lg-right">
-                                    <h4 class="text-white">DFloCloud</h4>
-                                    <p class="mb-0 text-white-50">
-                                        This a clone of the popular web application, SoundCloud! 
-                                        On DFloCloud you can upload mp3 music files with customer song artwork to share with friends and family! 
-                                        You can create and share playlists with those who need to hear what you have going on!
-                                    </p>
-                                    <hr class="d-none d-lg-block mb-0 me-0" />
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+          </details>
+          <details name="work" data-art="trades">
+            <summary><span class="number">05</span>PokéUp<span class="type">Marketplace</span><span class="plus" aria-hidden="true"></span></summary>
+            <div class="description">
+              <p>A marketplace for Pokémon trainers to list, buy, sell, and trade with one another.</p>
+              <a class="under" href="https://github.com/dnlflores/poke-up" aria-label="View on GitHub: PokéUp">View on GitHub <svg aria-hidden="true"><use href="#out"/></svg></a>
             </div>
-        </section>
-        <!-- Contact-->
-        <section class="contact-section bg-black" id="contact">
-            <div class="container px-4 px-lg-5">
-                <h2 class="text-white mb-5">Contact</h2>
-                <div class="row gx-4 gx-lg-5">
-                    <div class="col-md-4 mb-3 mb-md-0">
-                        <div class="card py-4 h-100">
-                            <div class="card-body text-center">
-                                <i class="fas fa-map-marked-alt text-primary mb-2"></i>
-                                <h4 class="text-uppercase m-0">Located</h4>
-                                <hr class="my-4 mx-auto" />
-                                <div class="small text-black-50">Rancho Cucamonga, California</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-4 mb-3 mb-md-0">
-                        <div class="card py-4 h-100">
-                            <div class="card-body text-center">
-                                <i class="fas fa-envelope text-primary mb-2"></i>
-                                <h4 class="text-uppercase m-0">Email</h4>
-                                <hr class="my-4 mx-auto" />
-                                <div class="small text-black-50"><a href="mailto:daniel.flores4930@gmail.com" target="_blank">daniel.flores4930@gmail.com</a></div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-4 mb-3 mb-md-0">
-                        <div class="card py-4 h-100">
-                            <div class="card-body text-center">
-                                <i class="fas fa-mobile-alt text-primary mb-2"></i>
-                                <h4 class="text-uppercase m-0">Phone</h4>
-                                <hr class="my-4 mx-auto" />
-                                <div class="small text-black-50">+1 (909) 736-7046</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="social d-flex justify-content-center">
-                    <a class="mx-2" href="https://www.linkedin.com/in/daniel-flores-764a0b21b/" target="_blank"><i class="fab fa-linkedin"></i></a>
-                    <a class="mx-2" href="https://github.com/dnlflores" target="_blank"><i class="fab fa-github"></i></a>
-                </div>
-            </div>
-        </section>
-        <!-- Footer-->
-        <footer class="footer bg-black small text-center text-white-50"><div class="container px-4 px-lg-5">Copyright &copy; Daniel Flores 2022</div></footer>
-        <!-- Bootstrap core JS-->
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
-        <!-- Core theme JS-->
-        <script src="js/scripts.js"></script>
-        <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *-->
-        <!-- * *                               SB Forms JS                               * *-->
-        <!-- * * Activate your form at https://startbootstrap.com/solution/contact-forms * *-->
-        <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *-->
-        <script src="https://cdn.startbootstrap.com/sb-forms-latest.js"></script>
-    </body>
+          </details>
+        </div>
+      </div>
+    </section>
+    <section id="about" class="section">
+      <div class="bio">
+        <h2>About me<span>.</span></h2>
+        <p>My first tinkering project was a Game Boy Advance SP. Then it was my iPhone, then my Switch. I’d go looking for one small fix and end up learning how the whole thing worked.</p>
+        <p>That’s still my favorite part of programming. I’m a software engineer at QA Wolf, and on my own time I build apps for things I want to do, like checking in on my Mac from my phone.</p>
+        <p id="skills"><strong>My toolkit</strong> SwiftUI, JavaScript, React, Python, Flask, and PostgreSQL.</p>
+        <a download class="pill" href="assets/Flores_Daniel_Resume.docx">Résumé <svg aria-hidden="true"><use href="#down"/></svg></a>
+      </div>
+      <figure><img class="portrait" src="assets/img/daniel.webp" width="1050" height="788" alt="Daniel Flores sitting on a park bench" loading="lazy"><img class="sticker" src="assets/sky/deals.png" alt="" loading="lazy"></figure>
+    </section>
+  </main>
+  <footer id="contact">
+    <div class="section">
+      <a class="post" href="mailto:daniel.flores4930@gmail.com" aria-label="Send Daniel an email">
+        <svg viewBox="0 0 94 77" shape-rendering="crispEdges" aria-hidden="true">
+          <g fill="#ffe894">
+            <path d="M10 14h2v3h3v2h-3v3h-2v-3H7v-2h3zM83 44h2v3h3v2h-3v3h-2v-3h-3v-2h3zM78 15h2v2h-2zM20 67h2v2h-2z"/>
+          </g>
+          <g class="parcel">
+            <path fill="#7763ab" d="M21 32h52v32H21z"/>
+            <path fill="#c098d1" d="M21 32 47 14l26 18-26 19z"/>
+            <g class="letter">
+              <path fill="#fff8da" stroke="#593d85" d="M26 28h42v33H26z"/>
+              <path fill="#ff5142" d="M39 33h6v2h4v-2h6v2h2v5h-2v2h-2v2h-2v2h-2v2h-4v-2h-2v-2h-2v-2h-2v-2h-2v-5h2z"/>
+            </g>
+            <path fill="#9583da" d="M21 32 47 49l26-17v31H21z"/>
+            <path fill="#ecdfff" d="M21 32 45 49 21 63zm52 0L49 49l24 14z"/>
+            <path fill="#bdadfa" d="m21 63 26-16 26 16z"/>
+          </g>
+        </svg>
+      </a>
+      <h2>Say hello<span>.</span></h2>
+      <div class="email"><a href="mailto:daniel.flores4930@gmail.com">daniel.flores4930@gmail.com <svg aria-hidden="true"><use href="#out"/></svg></a></div>
+      <div class="end"><a href="https://github.com/dnlflores">GitHub</a><a href="https://www.linkedin.com/in/daniel-flores-764a0b21b/">LinkedIn</a><a href="#page-top">Back to top <svg aria-hidden="true"><use href="#down"/></svg></a></div>
+    </div>
+  </footer>
+</body>
 </html>
